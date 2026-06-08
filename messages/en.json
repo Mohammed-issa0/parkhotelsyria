@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "title": "The Park Hotel | فندق الحديقة - Aleppo, Syria",
+    "description": "The Park Hotel in Aleppo - Prime location facing the park, free Wi-Fi, breakfast, pool, and parking. Book your stay today."
+  },
+  "nav": {
+    "home": "Home",
+    "rooms": "Rooms",
+    "gallery": "Gallery",
+    "about": "About",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "welcome": "Welcome to",
+    "subtitle": "Enjoy a comfortable stay in a prime location facing the public park, in the heart of Aleppo",
+    "bookNow": "Book Now",
+    "explore": "Explore Rooms",
+    "rating": "Rating",
+    "reviews": "reviews"
+  },
+  "about": {
+    "title": "About the Hotel",
+    "subtitle": "A distinguished hotel experience in the heart of Aleppo",
+    "description": "The Park Hotel is strategically located on Baghdad Station Street next to Aleppo's train station, overlooking the beautiful public park. The hotel offers comfortable, clean accommodation with excellent reception service in the safe Al-Ourouba neighborhood, close to all amenities.",
+    "locationTitle": "Prime Location",
+    "locationDesc": "City center, close to Azizieh and renowned restaurants and cafes",
+    "viewTitle": "Panoramic Views",
+    "viewDesc": "Most rooms overlook the large public park in front of the hotel",
+    "serviceTitle": "Excellent Service",
+    "serviceDesc": "Friendly and helpful reception staff around the clock",
+    "pageTitle": "About Us",
+    "pageSubtitle": "The Story of The Park Hotel",
+    "story1": "The Park Hotel is one of the best mid-range hotels in Aleppo, combining comfort, prime location, and fair prices. Since its opening, it has welcomed thousands of guests from Syria and around the world.",
+    "story2": "Located in the Al-Ourouba neighborhood, one of Aleppo's prestigious districts, steps from the train station and public park. This location makes it an ideal starting point for exploring the city.",
+    "story3": "We pride ourselves on offering clean, comfortable rooms, free breakfast, free Wi-Fi, parking, and a pool — everything you need for a pleasant stay."
+  },
+  "amenities": {
+    "title": "Amenities & Services",
+    "subtitle": "Everything you need for a comfortable stay",
+    "wifi": "Free Wi-Fi",
+    "breakfast": "Free Breakfast",
+    "parking": "Free Parking",
+    "pool": "Swimming Pool",
+    "ac": "Air Conditioning",
+    "kidFriendly": "Kid-Friendly"
+  },
+  "rooms": {
+    "title": "Our Rooms",
+    "subtitle": "Choose the perfect room for your stay",
+    "pageTitle": "Rooms & Suites",
+    "pageSubtitle": "Comfort and elegance in every detail",
+    "standard": {
+      "name": "Standard Room",
+      "desc": "A comfortable, clean room with all essential amenities, ideal for travelers.",
+      "features": ["Double bed", "Private bathroom", "Air conditioning", "TV", "Wi-Fi"]
+    },
+    "deluxe": {
+      "name": "Deluxe Room",
+      "desc": "A spacious room with park views and extra space for comfort.",
+      "features": ["Park view", "Spacious layout", "Mini bar", "Safe", "Wi-Fi"]
+    },
+    "suite": {
+      "name": "Luxury Suite",
+      "desc": "A generous suite with separate living area, perfect for families and extended stays.",
+      "features": ["Living room", "Panoramic view", "Room service", "Luxury bathroom", "Wi-Fi"]
+    },
+    "bookRoom": "Book This Room",
+    "perNight": "per night"
+  },
+  "gallery": {
+    "title": "Photo Gallery",
+    "subtitle": "Discover the beauty of The Park Hotel",
+    "pageTitle": "Photo Gallery",
+    "pageSubtitle": "Glimpses of our hotel",
+    "all": "All",
+    "exterior": "Exterior",
+    "rooms": "Rooms",
+    "food": "Food & Drink"
+  },
+  "reviews": {
+    "title": "Guest Reviews",
+    "subtitle": "What our guests say about their stay"
+  },
+  "cta": {
+    "title": "Ready to Book Your Stay?",
+    "subtitle": "Contact us now and reserve your room at The Park Hotel",
+    "button": "Book Now"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to help",
+    "pageTitle": "Contact & Booking",
+    "pageSubtitle": "Send a booking request or inquiry",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "website": "Website",
+    "hours": "Available 24/7",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "Enter your name",
+      "phone": "Phone Number",
+      "phonePlaceholder": "+963 xxx xxx xxxx",
+      "email": "Email Address",
+      "emailPlaceholder": "example@email.com",
+      "checkIn": "Check-in Date",
+      "checkOut": "Check-out Date",
+      "guests": "Number of Guests",
+      "guestsPlaceholder": "Select number of guests",
+      "roomType": "Room Type",
+      "roomTypePlaceholder": "Select room type",
+      "notes": "Additional Notes",
+      "notesPlaceholder": "Any special requests...",
+      "submitWhatsApp": "Send via WhatsApp",
+      "submitEmail": "Send via Email",
+      "required": "This field is required"
+    },
+    "mapTitle": "Our Location"
+  },
+  "footer": {
+    "description": "The Park Hotel - Comfortable accommodation in the heart of Aleppo facing the public park",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "rights": "All rights reserved"
+  }
+}
